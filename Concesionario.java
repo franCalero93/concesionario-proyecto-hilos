@@ -27,7 +27,7 @@ public class Concesionario {
         Cliente[] clientes = new Cliente[9];
 
         for(int i= 0; i < 9; i++){
-            clientes[i] = new Cliente("Cliente: " + i,semaforo, coches);
+            clientes[i] = new Cliente("Cliente: " + (i+1) ,semaforo, coches);
             //cada cliente tiene su nombre, un semaforo compartido y la misma lista de coches.
         }
 
